@@ -99,20 +99,6 @@ I'm building practical projects to sharpen my development skills and exploring n
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=tdat910&theme=radical&background=0f172a&stroke=00F0FF&fire=FF00AA&currStreakNum=ffffff&sideNums=00F0FF&hide_border=true" alt="GitHub Streak" />
 </div>
 
-<br/>
-
-<div align="center">
-  <!-- Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tdat910&bg_color=0f172a&color=00F0FF&line=FF00AA&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
-</div>
-
-<br/>
-
-<div align="center">
-  <!-- Snake Animation (Requires GitHub Action setup) -->
-  <img src="https://github.com/tdat910/tdat910/raw/output/github-contribution-grid-snake.svg" alt="Snake Animation" width="100%" />
-</div>
-
 ---
 
 ## Get in Touch
