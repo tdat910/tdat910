@@ -24,7 +24,7 @@
 
 ## 🚀 About Me
 
-I'm **Tong Dat**, a Software Engineering student at Passerelles Numériques Vietnam (PNV). I enjoy turning ideas into practical software, especially full-stack web development, from intuitive user interfaces to backend logic and databases.
+I'm a **Software Engineering** student at Passerelles Numériques Vietnam (PNV). I enjoy turning ideas into practical software, especially full-stack web development, from intuitive user interfaces to backend logic and databases.
 
 **Currently focused on:** Building practical projects, exploring new technologies, and learning software engineering best practices.
 
