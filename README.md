@@ -1,20 +1,142 @@
-## Hi there 👋
+<div align="center">
 
-# 💫 About Me:
-Hi, I'm **Tong Dat**, a Software Engineering student at Passerelles Numériques Vietnam (PNV).<br><br>I enjoy turning ideas into practical software, especially full-stack web development: from intuitive user interfaces to backend logic and databases.<br><br>**Currently focused on:**<br>- Building practical projects to sharpen my development skills<br>- Exploring new technologies and improving my problem-solving<br>- Learning software engineering best practices and collaborative workflows<br><br>**My approach:** Learn by building, understand before implementing, and improve with every project.<br><br>Always curious, always learning. 🚀
+<!-- HERO BANNER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,100:FF00AA&height=280&section=header&text=Hello,%20I%27m%20Tong%20Dat&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=00F0FF&center=true&vCenter=true&width=1000&lines=Full+Stack+Developer" width="100%" />
 
+<br/>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/nguyenhuutdat) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/t_dat910/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nguyenhuutongdat/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dat.nguyen27@student.passerellesnumeriques.org) 
+<!-- REPLACEMENT FOR TROPHIES: RELIABLE STATS -->
+<div align="center">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=tdat910&show_icons=true&theme=radical&bg_color=0f172a&title_color=00F0FF&icon_color=FF00AA&text_color=ffffff&hide_border=true&count_private=true" alt="Tong Dat's GitHub Stats" />
+</div>
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=tdat910&theme=aura&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=tdat910&theme=aura&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=tdat910&theme=aura&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<br/><br/>
+
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/nguyenhuutdat)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/t_dat910/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nguyenhuutongdat/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dat.nguyen27@student.passerellesnumeriques.org)
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=tdat910&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 About Me
+
+I'm **Tong Dat**, a Software Engineering student at Passerelles Numériques Vietnam (PNV). I enjoy turning ideas into practical software, especially full-stack web development, from intuitive user interfaces to backend logic and databases.
+
+**Currently focused on:** Building practical projects, exploring new technologies, and learning software engineering best practices.
+
+My approach is to learn by building, understand before implementing, and improve with every project. Always curious, always learning. 🚀
+
+---
+
+## 💻 Tech Stack
+
+### **Languages**
+<div align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+</div>
+
+### **Frontend**
+<div align="center">
+  <img src="https://img.shields.io/badge/Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+</div>
+
+### **Backend**
+<div align="center">
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
+  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" />
+</div>
+
+### **Database & Data**
+<div align="center">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+</div>
+
+### **Tools**
+<div align="center">
+  <img src="https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitLab-181717?style=for-the-badge&logo=gitlab&logoColor=white" />
+</div>
+
+---
+
+
+
+---
+
+## 🌟 Open-Source & Contributions
+
+I'm building practical projects to sharpen my development skills and exploring new technologies while improving my problem-solving.
+
+---
+
+##  GitHub Analytics
+
+<div align="center">
+  <!-- GitHub Stats & Top Langs -->
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=tdat910&show_icons=true&theme=radical&bg_color=0f172a&title_color=00F0FF&icon_color=FF00AA&text_color=ffffff&hide_border=true" width="48%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=tdat910&layout=compact&theme=radical&bg_color=0f172a&title_color=00F0FF&text_color=ffffff&hide_border=true" width="48%" alt="Top Languages" />
+</div>
+
+<br/>
+
+<div align="center">
+  <!-- Streak Stats -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tdat910&theme=radical&background=0f172a&stroke=00F0FF&fire=FF00AA&currStreakNum=ffffff&sideNums=00F0FF&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <!-- Activity Graph -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tdat910&bg_color=0f172a&color=00F0FF&line=FF00AA&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+</div>
+
+<br/>
+
+<div align="center">
+  <!-- Snake Animation (Requires GitHub Action setup) -->
+  <img src="https://github.com/tdat910/tdat910/raw/output/github-contribution-grid-snake.svg" alt="Snake Animation" width="100%" />
+</div>
+
+---
+
+## Get in Touch
+
+<div align="center">
+
+**Let's build something awesome together!**
+
+<a href="https://linkedin.com/in/nguyenhuutongdat/">
+  <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:dat.nguyen27@student.passerellesnumeriques.org">
+  <img src="https://img.shields.io/badge/Send%20me%20an%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+*"Build. Ship. Repeat."*
+
+</div>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,100:FF00AA&height=120&section=footer" width="100%" />
+<!-- Extra metric 2 -->
+<!-- yolo badge -->
