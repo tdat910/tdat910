@@ -1,15 +1,15 @@
 <div align="center">
 
 <!-- HERO BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,100:FF00AA&height=280&section=header&text=Hello,%20I%27m%20Tong%20Dat&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=00F0FF&center=true&vCenter=true&width=1000&lines=Full+Stack+Developer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,100:FF00AA&height=280&section=header&text=Hello,%20I%27m%20Tổng%20Đạt&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=00F0FF&center=true&vCenter=true&width=1000&lines=Software+Engineer" width="100%" />
 
 <br/>
 
 <!-- REPLACEMENT FOR TROPHIES: RELIABLE STATS -->
-<div align="center">
+<!-- <div align="center">
   <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=tdat910&show_icons=true&theme=radical&bg_color=0f172a&title_color=00F0FF&icon_color=FF00AA&text_color=ffffff&hide_border=true&count_private=true" alt="Tong Dat's GitHub Stats" />
-</div>
+</div> -->
 
 <br/><br/>
 
@@ -120,6 +120,10 @@ I'm building practical projects to sharpen my development skills and exploring n
 <div align="center">
 
 **Let's build something awesome together!**
+
+<a href="https://tongdat-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-00F0FF?style=for-the-badge&logo=google-chrome&logoColor=white" />
+</a>
 
 <a href="https://linkedin.com/in/nguyenhuutongdat/">
   <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
