@@ -99,6 +99,15 @@ I'm building practical projects to sharpen my development skills and exploring n
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=tdat910&theme=radical&background=0f172a&stroke=00F0FF&fire=FF00AA&currStreakNum=ffffff&sideNums=00F0FF&hide_border=true" alt="GitHub Streak" />
 </div>
 
+## Snake Contributions
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tdat910/tdat910/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="Animated snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/tdat910/tdat910/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
 ---
 
 ## Get in Touch
