@@ -8,7 +8,7 @@
 
 <!-- REPLACEMENT FOR TROPHIES: RELIABLE STATS -->
 <!-- <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=tdat910&show_icons=true&theme=radical&bg_color=0f172a&title_color=00F0FF&icon_color=FF00AA&text_color=ffffff&hide_border=true&count_private=true" alt="Tong Dat's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=tdat910&show_icons=true&theme=radical&bg_color=0f172a&title_color=00F0FF&icon_color=FF00AA&text_color=ffffff&hide_border=true&count_private=true" alt="Tong Dat's GitHub Stats" />
 </div> -->
 
 <br/><br/>
@@ -88,15 +88,17 @@ I'm building practical projects to sharpen my development skills and exploring n
 
 <div align="center">
   <!-- GitHub Stats & Top Langs -->
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=tdat910&show_icons=true&theme=radical&bg_color=0f172a&title_color=00F0FF&icon_color=FF00AA&text_color=ffffff&hide_border=true" width="48%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=tdat910&layout=compact&theme=radical&bg_color=0f172a&title_color=00F0FF&text_color=ffffff&hide_border=true" width="48%" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=tdat910&show_icons=true&theme=radical&bg_color=0f172a&title_color=00F0FF&icon_color=FF00AA&text_color=ffffff&hide_border=true" width="48%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tdat910&layout=compact&theme=radical&bg_color=0f172a&title_color=00F0FF&text_color=ffffff&hide_border=true" width="48%" alt="Top Languages" />
 </div>
 
-<br/>
+## GitHub Streak
 
 <div align="center">
-  <!-- Streak Stats -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tdat910&theme=radical&background=0f172a&stroke=00F0FF&fire=FF00AA&currStreakNum=ffffff&sideNums=00F0FF&hide_border=true" alt="GitHub Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tdat910/tdat910/output/github-streak-dark.svg" />
+    <img alt="GitHub contribution streak statistics for the last 365 UTC days" src="https://raw.githubusercontent.com/tdat910/tdat910/output/github-streak.svg" />
+  </picture>
 </div>
 
 ## Snake Contributions
@@ -127,10 +129,6 @@ I'm building practical projects to sharpen my development skills and exploring n
 <a href="mailto:dat.nguyen27@student.passerellesnumeriques.org">
   <img src="https://img.shields.io/badge/Send%20me%20an%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-
-<br/><br/>
-
-*"Build. Ship. Repeat."*
 
 </div>
 
