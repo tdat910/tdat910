@@ -128,10 +128,6 @@ I'm building practical projects to sharpen my development skills and exploring n
   <img src="https://img.shields.io/badge/Send%20me%20an%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<br/><br/>
-
-*"Build. Ship. Repeat."*
-
 </div>
 
 <br/>
